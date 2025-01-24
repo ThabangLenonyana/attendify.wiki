@@ -45,19 +45,19 @@ We follow the Git Flow branching model for our project to manage feature develop
 The Git Flow model uses the following primary branches:
 
 * **main**: Contains the production-ready code
-* **develop**: Integration branch for features; reflects the latest delivered development changes for the next release
+* **dev**: Integration branch for features; reflects the latest delivered development changes for the next release
 
 Supporting branches:
 
-* **Feature Branches** (feature/): Used to develop new features for the upcoming or a distant future release
+* **Feature Branches** (feat/): Used to develop new features for the upcoming or a distant future release
 * **Release Branches** (release/): Supports preparation of a new production release
 * **Hotfix Branches** (hotfix/*): Supports quick patches to the production code
 
 ### Branch Naming Conventions
 
 * Feature Branches:
-    * Prefix: feature/
-    * Example: feature/user-authentication
+    * Prefix: feat/
+    * Example: feat/user-authentication
 
 * Release Branches:
     * Prefix: release/
@@ -71,8 +71,8 @@ Supporting branches:
 
 1. Create a Branch:
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 git checkout -b feature/your-feature-name
 ```
 
@@ -80,8 +80,8 @@ git checkout -b feature/your-feature-name
 
 3. Sync with develop:
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 git checkout feature/your-feature-name
 git merge develop
 ```
